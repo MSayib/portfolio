@@ -1,0 +1,1 @@
+import{S as e}from"./chunk-CnVuqOLn.js";var t=e({default:()=>n}),n=`Blog | M. Sayib Ismail`;export{t};

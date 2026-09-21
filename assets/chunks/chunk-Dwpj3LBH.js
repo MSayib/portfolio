@@ -1,0 +1,1 @@
+import{S as e}from"./chunk-CnVuqOLn.js";var t=e({title:()=>n}),n=`Sayib Roziq — Backend Engineer`;export{t};
